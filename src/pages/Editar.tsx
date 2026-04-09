@@ -20,7 +20,7 @@ export const Editar = () => {
     const cargarDatos = async () => {
       try {
         const token = localStorage.getItem('token_transandes');
-        const respuesta = await axios.get(`http://transandes-api.onrender.com/api/admin/conductores/${id}`, {
+        const respuesta = await axios.get(`https://transandes-backend.onrender.com/api/admin/conductores/${id}`, {
           headers: { Authorization: `Bearer ${token}` }
         });
         const c = respuesta.data;
